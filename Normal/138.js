@@ -1,7 +1,5 @@
 let str = "abcabc";
-let k=2;
 let sub=""
-
 
 for(let i=0;i<str.length;i++){
     if(!sub.includes(str[i])){
@@ -10,3 +8,4 @@ for(let i=0;i<str.length;i++){
 }
 
 console.log(sub);
+
